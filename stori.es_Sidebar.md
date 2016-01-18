@@ -5,6 +5,8 @@
 ## Viewing and Curating Your Stories
 ### The View Stories Tab
 
+# stori.es QA Testing Reference
+
 # stori.es Developer Reference
 
-# stori.es QA Testing Reference
+
