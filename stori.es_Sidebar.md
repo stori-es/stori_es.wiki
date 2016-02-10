@@ -1,6 +1,6 @@
 # [stori.es Home] (https://github.com/stori-es/stori_es/wiki)
-# [stori.es Help](https://github.com/stori-es/stori_es/wiki/1.1-stori.es-Help)
-### [Getting Started] (https://github.com/stori-es/stori_es/wiki/1.12-Getting-Started)
+# [stori.es Help](https://github.com/stori-es/stori_es/wiki/1.0-stori.es-Help)
+### [Getting Started] (https://github.com/stori-es/stori_es/wiki/1.1-Getting-Started)
 ### [Viewing and Curating Your Stories] (https://github.com/stori-es/stori_es/wiki/1.2-Viewing-and-Curating-Your-Stories)
 ### Working with the Questionnaire Builder
 ### Publishing Collections
