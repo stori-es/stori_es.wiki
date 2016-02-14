@@ -32,4 +32,31 @@ _**You can include an image within the text block!**_ To add an image, click the
 
 ***
 
+Click _Done_ to add the content to your questionnaire. Tip: Click the _Preview_ button at the top of the screen to see what your changes look like on the published questionnaire.  
+
+### Document
+Lets you embed a PDF in your questionnaire that storytellers can read while responding to the questionnaire, by providing the PDF’s URL and optionally, a title for the document. Note that the document must be a PDF and must have a web address (URL).  Click _Done_ to add the PDF to your questionnaire.  
+
+### Image 
+Lets you, the questionnaire builder, display an image in the published questionnaire.  
+
+1. You can add the JPG, GIF, or PNG image by uploading it or by dragging it from your computer into the top window. (Note that the image cannot be larger than 4MB.)
+  1. To upload the image, click the _Choose an image to upload button_.  Select the image to upload from your computer. 
+  1. To add an image by dragging it, click an image from your computer and drag it to the top window – anywhere in the area outlined with the dotted line.  
+
+  A progress bar indicates the upload is taking place. Once it's finished, the filename of the image you uploaded appears in the _File:_ window:  
+
+1. You also have the choice to add a caption and Alt (alternate) text to the image.
+
+
+***
+What is Alt text? It’s descriptive text (like a caption) that appears to the viewer if the image itself is not available, for example because images are turned off in the web browser or a screen reader is being used.
+
+***
+
+1. Click Done to add the image to your questionnaire.
+
+
+ 
+
 
