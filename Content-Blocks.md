@@ -11,7 +11,9 @@
 ### Text 
 Lets you, the questionnaire builder, enter any text you want to appear on your questionnaire and to style it however you would like using a rich text editor. Just type and format the text you want to publish in the text edit window.  
 
-  _**You can include an image within the text block!**_ To add an image, click the Image slider:
+  
+***
+_**You can include an image within the text block!**_ To add an image, click the Image slider:
 
 
   The Add Image controls appear:
@@ -22,10 +24,12 @@ Lets you, the questionnaire builder, enter any text you want to appear on your q
     1. To add an image by dragging it, click an image from your computer and drag it to the top window – anywhere in the area outlined with the dotted line.
   A progress bar indicates the upload is taking place. Once it's finished, the filename of the image you uploaded appears in the _File:_ window:
 
+1. You also have the choice to add a caption and Alt (alternate) text to the image. **Tip:** Alt text is descriptive text, similar to a caption, that appears to the viewer if the image itself is not available, for example because images are turned off in the web browser or a screen reader is being used.
 
-You also have the choice to add a caption and Alt (alternate) text to the image. Tip: Alt text is descriptive text, similar to a caption, that appears to the viewer if the image itself is not available, for example because images are turned off in the web browser or a screen reader is being used.
+1. Use the _Size_ radio buttons to choose how large you want the image to appear.
 
-Use the Size radio buttons to choose how large you want the image to appear.
+1. Use the _Position_ radio buttons to choose where the image appears.
 
-Use the Position radio buttons to choose where the image appears.
+***
+
 
