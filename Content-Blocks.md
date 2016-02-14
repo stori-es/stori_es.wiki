@@ -50,10 +50,10 @@ Lets you, the questionnaire builder, display an image in the published questionn
 
 
   ***
-  What is Alt text? It’s descriptive text (like a caption) that appears to the viewer if the image itself is not available, for example because images are turned off in the web browser or a screen reader is being used.
+  _**What is Alt text?**_ It’s descriptive text (like a caption) that appears to the viewer if the image itself is not available, for example because images are turned off in the web browser or a screen reader is being used.
   ***
 
-1. Click Done to add the image to your questionnaire.
+1. Click _Done_ to add the image to your questionnaire.
 
 
  
