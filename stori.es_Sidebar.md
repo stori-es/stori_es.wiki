@@ -2,7 +2,7 @@
 # [stori.es Help](https://github.com/stori-es/stori_es/wiki/1.0-stori.es-Help)
 ### [Getting Started] (https://github.com/stori-es/stori_es/wiki/1.1-Getting-Started)
 ### [Viewing and Curating Your Stories] (https://github.com/stori-es/stori_es/wiki/1.2-Viewing-and-Curating-Your-Stories)
-### Working with the Questionnaire Builder
+### [Working with the Questionnaire Builder] (https://github.com/stori-es/stori_es/wiki/1.3-Working-with-the-Questionnaire-Builder)
 ### Publishing Collections
 ### Embedding stori.es Content on a Website
 ### Working with Search
