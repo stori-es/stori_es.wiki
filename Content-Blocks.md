@@ -1,12 +1,12 @@
 ## Content Blocks  
 
-* Text
-* Document
-* Image
-* Audio
-* Video
-* Story
-* Collection  
+* [Text](https://github.com/stori-es/stori_es/wiki/Content-Blocks#text)
+* [Document](https://github.com/stori-es/stori_es/wiki/Content-Blocks#text)
+* [Image](https://github.com/stori-es/stori_es/wiki/Content-Blocks#image)
+* [Audio](https://github.com/stori-es/stori_es/wiki/Content-Blocks#audio)
+* [Video](https://github.com/stori-es/stori_es/wiki/Content-Blocks#video)
+* [Story](https://github.com/stori-es/stori_es/wiki/Content-Blocks#story)
+* [Collection](https://github.com/stori-es/stori_es/wiki/Content-Blocks#collection)
 
 ### Text 
 Lets you, the questionnaire builder, enter any text you want to appear on your questionnaire and to style it however you would like using a rich text editor. Just type and format the text you want to publish in the text edit window.  
@@ -71,5 +71,4 @@ Lets you, the questionnaire builder, include an existing collection from the sto
 
 
  
-
 
