@@ -53,7 +53,21 @@ Lets you, the questionnaire builder, display an image in the published questionn
   _**What is Alt text?**_ It’s descriptive text (like a caption) that appears to the viewer if the image itself is not available, for example because images are turned off in the web browser or a screen reader is being used.
   ***
 
-1. Click _Done_ to add the image to your questionnaire.
+1. Click _Done_ to add the image to your questionnaire.  
+
+### Audio
+Lets you, the questionnaire builder, include an audio clip with the questionnaire. For now, SoundCloud URLs are the only audio links supported. You have the option to add a title and a description to the audio clip. Click _Done_ to add the audio to your questionnaire. Storytellers can play the clip using the audio player that appears on the published questionnaire!
+
+### Video
+Lets you, the questionnaire builder, include a video clip with the questionnaire. For now, only YouTube videos can be attached. You have the option to add a title and a description to the video clip. Click _Done_ to add the audio to your questionnaire. Storytellers can play the clip using the video player that appears on the published questionnaire!  
+
+### Story 
+Lets you, the questionnaire builder, include an existing story from the stori.es platform with the questionniare.
+
+### Collection
+Lets you, the questionnaire builder, include an existing collection from the stori.es platform with the questionniare.
+
+
 
 
  
