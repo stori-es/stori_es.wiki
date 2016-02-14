@@ -1,7 +1,7 @@
 ## Content Blocks  
 
 * [Text](https://github.com/stori-es/stori_es/wiki/Content-Blocks#text)
-* [Document](https://github.com/stori-es/stori_es/wiki/Content-Blocks#text)
+* [Document](https://github.com/stori-es/stori_es/wiki/Content-Blocks#document)
 * [Image](https://github.com/stori-es/stori_es/wiki/Content-Blocks#image)
 * [Audio](https://github.com/stori-es/stori_es/wiki/Content-Blocks#audio)
 * [Video](https://github.com/stori-es/stori_es/wiki/Content-Blocks#video)
