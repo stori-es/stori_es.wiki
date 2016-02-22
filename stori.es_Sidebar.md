@@ -4,7 +4,7 @@
 ### [Viewing and Curating Your Stories] (https://github.com/stori-es/stori_es/wiki/1.2-Viewing-and-Curating-Your-Stories)
 ### [Working with the Questionnaire Builder] (https://github.com/stori-es/stori_es/wiki/1.3-Working-with-the-Questionnaire-Builder)
 ### [Publishing Collections] (https://github.com/stori-es/stori_es/wiki/1.4-Publishing-Collections#publishing-collections)
-### Embedding stori.es Content on a Website
+### [Embedding stori.es Content on a Website] (https://github.com/stori-es/stori_es/wiki/1.5-Embedding-stori.es-Content-on-a-Website#embedding-stories-content-on-a-website)
 ### Working with Search
 ### Useful Tools
 
