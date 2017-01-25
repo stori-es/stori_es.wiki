@@ -1,6 +1,8 @@
-If you forget your password, you can request a new password from the sign in page. **Tip:** You can change your password at any time.  
+If you forget your password, you can request a new password from the sign in page.  
+**Tip:** You can change your password at any time, by signing in and going to your account detail screen.
 
 To request a new password:  
+
 1. Click _Need help?_ at the bottom of the sign in screen to select a new password.     
 2. When you click _Need help?_, two links are displayed at the bottom of the sign in screen: _Forgot password?_ and _Contact support_.  Click _Forgot password?_  
 3. The Forgot password screen displays. Type in your username or email address. Then click _Reset password_.  
