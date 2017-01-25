@@ -1,5 +1,7 @@
 You can reach out for help from the stori.es support team whether or not you are signed in to the stori.es platform.
 
+[If You Are Not Signed in](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#if-you-are-not-signed-in-to-stories)
+
 ## If You Are Not Signed in to stori.es
 
 To request support without signing in to stori.es:
