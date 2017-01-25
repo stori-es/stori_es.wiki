@@ -1,8 +1,14 @@
 If you forget your password, you can request a new password from the sign in page. **Tip:** You can change your password at any time.  
 
 To request a new password:  
-1.  Click _Need help?_ at the bottom of the sign in screen to select a new password.  
-2. When you click _Need help?_, two links are displayed at the bottom of the sign in screen: _Forgot password?_ and _Contact support_.  Click _Forgot password?_
+1. Click _Need help?_ at the bottom of the sign in screen to select a new password.     
+2. When you click _Need help?_, two links are displayed at the bottom of the sign in screen: _Forgot password?_ and _Contact support_.  Click _Forgot password?_  
+3. The Forgot password screen displays. Type in your username or email address. Then click _Reset password_.  
+4. A screen displays. It instructs you to check your email. Note that the Reset Password email is always sent to your primary email account. When you receive the email in your primary email account, click the link in the email's first paragraph. 
+5. The Reset password screen displays. In the _Password_ field, enter your new password. In the _Confirm Password _field, re-enter your new password. Click _Submit_. **Tip:** The link in the first paragraph of the email expires after 6 hours. However, you can still reset your password using:  
+[https://stori.es/forgot-password](https://stori.es/forgot-password)
+
+
 
 
 
