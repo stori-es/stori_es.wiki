@@ -1,0 +1,23 @@
+You can reach out for help from the stori.es support team whether or not you are signed in to the stori.es platform.
+
+## If You Are Not Signed In to stori.es
+
+To request support without signing in to stori.es:
+
+1. From your browser, go to the stori.es sign in page. 
+2. On the sign in page, click _Need Help?_ at the bottom of the screen. When you click _Need Help?_, two links are displayed at the bottom of the sign in screen: _Forgot password?_ and _Contact support_. 
+3. Click _Contact support_. A blank email message opens in your device's default email application.
+
+
+## If You Are Signed in to stori.es
+
+To request support if you are signed in to the stori.es platform, click the _Support_ link. The _Support_ link is available in the footer that appears on every page in stori.es. **Note:** If the footer links are not visible, close or minimize the Notification tray.  
+
+A blank email message opens in your device's default email application.
+
+## About the Support Email  
+The blank email message is addressed to the stories support team:
+[stories@cr.consumer.org](stories@cr.consumer.org)
+
+To get help, just describe the question or issue and click _Send_.
+
