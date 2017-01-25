@@ -1,5 +1,5 @@
 If you forget your password, you can request a new password from the sign in page.  
-**Tip:** You can change your password at any time, by signing in and going to your account detail screen.
+**Tip:** You can [change your password](https://github.com/stori-es/stori_es/wiki/Changing-Your-Password) at any time, by signing in and going to your account detail screen.
 
 To request a new password:  
 
