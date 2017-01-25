@@ -9,7 +9,7 @@ To request a new password:
 4. A screen displays. It instructs you to check your email. Note that the Reset Password email is always sent to your primary email account. When you receive the email in your primary email account, click the link in the email's first paragraph.  
 5. The Reset password screen displays. In the _Password_ field, enter your new password. In the _Confirm Password_ field, re-enter your new password. Click _Submit_. **Tip:** The link in the first paragraph of the email expires after 6 hours. However, you can still reset your password using:  
 [https://stori.es/forgot-password](https://stori.es/forgot-password)  
-6. The Success screen displays. You have successfully reset your password. You can now click _Sign in_ to log in to stori.es. After you click _Sign in_, the sign in screen appears, where you can enter your user name and new password.
+6. The Success screen displays. You have successfully reset your password. You can now click _Sign in_ to log in to stori.es. The sign in screen appears, where you can enter your user name and new password.
 
 
 
