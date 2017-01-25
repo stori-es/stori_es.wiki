@@ -1,9 +1,10 @@
 You can reach out for help from the stori.es support team whether or not you are signed in to the stori.es platform.
 
-[If You Are Not Signed in](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#if-you-are-not-signed-in-to-stories)  
-[If You Are Signed In](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#if-you-are-signed-in-to-stories)
+[Getting Support if you are not Signed in](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#if-you-are-not-signed-in-to-stories)  
+[Getting Support if you are Signed In](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#if-you-are-signed-in-to-stories)  
+[About the Support Email](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#about-the-support-email)
 
-## If You Are Not Signed in to stori.es
+## Getting Support If You Are Not Signed in to stori.es
 
 To request support without signing in to stori.es:
 
@@ -12,7 +13,7 @@ To request support without signing in to stori.es:
 3. Click _Contact support_. A blank email message opens in your device's default email application.
 
 
-## If You Are Signed in to stori.es
+## Getting Support If You Are Signed in to stori.es
 
 To request support if you are signed in to the stori.es platform, click the _Support_ link. The _Support_ link is available in the footer that appears on every page in stori.es. **Note:** If the footer links are not visible, close or minimize the Notification tray.  
 
