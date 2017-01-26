@@ -15,7 +15,7 @@ To request support without signing in to stori.es:
 
 ## Getting Support If You Are Signed in to stori.es
 
-To request support if you are signed in to the stori.es platform, click the _Support_ link. The _Support_ link is available in the footer that appears on every page in stori.es. **Note:** If the footer links are not visible, close or minimize the Notification tray.  
+To request support if you are signed in to the stori.es platform, click the _Support_ link. The _Support_ link is available in the footer that appears on every page in stori.es. **Note:** If the footer links are not visible, close or minimize the [notification tray](https://github.com/stori-es/stori_es/wiki/1.1-Getting-Started#system-messages-and-warnings-display-in-the-notification-tray).  
 
 A blank email message opens in your device's default email application.
 
