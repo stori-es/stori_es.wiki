@@ -14,7 +14,7 @@ Elements of the User Account Detail Page
 * [Notification tray] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#notification-tray) 
 
 ## Username  
-Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or type enter.  
+Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or press the enter key.  
 
 
 ## Preferences/Stories view icon  
