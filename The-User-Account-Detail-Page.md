@@ -1,0 +1,59 @@
+In the upper right corner of every page in stori.es, you see your username, your organization name, and the Sign out link. You click your username to access your user account detail page.  
+
+On your user account page:
+* You can change your username, name, and password. 
+* You can update your contact information and your language preferences. 
+* You can also see any stories you have submitted.  
+
+Elements of the User Account Detail Page
+* Username
+* Preferences/Stories view
+* Display Name
+* Notification tray  
+
+## Username  
+Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or type enter.  
+
+
+## Preferences/Stories view icon  
+This icon lets you choose to display either your preferences or any stories you have submitted. The Preferences view is displayed by default. Click on the Stories icon to see the Stories view. From the Stories view, click on the Preferences icon to return to the Preferences view.
+
+## Preferences/Stories view  
+Below your username, the page displays the information that corresponds to the view you choose: Preferences or Stories.  
+
+### Preferences view
+From Preferences, you can:
+* Change your password
+* Update your localization (language) settings
+
+By default, the _Password_ toggle button is selected. This view allows you to change your password. Click the _Localization_ toggle button to update your language settings.
+
+#### Updating Your Localization (language) Settings
+
+Localization (language) settings let you:
+* indicate to the stories platform which languages you are proficient in
+* let you choose whether to see all stories in the platform, regardless of language, or to choose to see only those stories in the language(s) you select.
+
+Use the following check boxes to indicate your language preferences:
+
+_Which languages are you proficient in? Mark your preferred language with a gold star._ Here, check the box next to each of the languages you are proficient in. **Note:** The ability to mark your preferred language with a gold star is not available yet. This field simply informs the stories platform administrators about your comfort level with each language. It does not have an affect on the language of the content you can view in stories.  
+
+
+_Only show me content in these languages by default._ 
+This box is unchecked by default. When this box is unchecked, you always see all stories in any language that match your search criteria. 
+If the box is checked, when you search for stories, your search returns only those stories written in the languages you have indicated you are proficient in. 
+
+### Stories view  
+
+To switch to the Stories view, click the Stories icon. The stories view displays [story cards](https://github.com/stori-es/stori_es/wiki/1.2.1-The-View-Stories-Tab#story-cards)  for all the stories you have submitted. You can [search] (https://github.com/stori-es/stori_es/wiki/1.2.1-The-View-Stories-Tab#search) and [sort] (https://github.com/stori-es/stori_es/wiki/1.2.1-The-View-Stories-Tab#sort-dropdown) this list of stories. 
+Click the Preferences icon to return to the Preferences view.
+
+
+
+## Display Name  
+The name you chose to use within the stori.es platform as your display name. It is associated with any stories, notes and attachments you submit in the platform.
+
+## User profile  
+Displays and allows you to update your contact information, language preferences, and any notes associated with your user account.
+
+
