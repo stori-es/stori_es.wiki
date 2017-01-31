@@ -58,6 +58,9 @@ The name you chose to use within the stori.es platform as your display name. It 
 
 ## User profile  
 View and update your contact information, language preferences, and any notes associated with your user account.  
+[Email] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#email) 
+[Phone Numbers] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#phone-numbers)  
+[Addresses] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#addresses)
 
 ### Email  
 
