@@ -78,7 +78,31 @@ You can [edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-St
 View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) phone numbers associated with your account.  
 
 ### Addresses
-View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) physical address information associated with your account.
+View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) physical address information associated with your account.  
+
+### Social
+View, add, edit or delete social media contact information associated with your account. Include any of the following social media IDs:
+* Facebook
+* Twitter
+* LinkedIn
+* Google+
+* Pinterest
+* Tumblr
+* Skype
+* SoundCloud
+* Flickr
+* Instagram
+* YouTube  
+
+### Languages
+Displays the organization's view of the user's language preferences. 
+
+### Notes
+In the Notes area, you can view any notes associated with the user or add a new note. Just type the note you want to add into the editable text box and press the Post button.  
+
+_About Notes_. Notes are viewable by anyone in your organization with access to stori.es but are not visible to storytellers. Currently, once a note is added, it can be edited but not deleted.
+
+
 
 
 
