@@ -1,4 +1,4 @@
-In the upper right corner of every page in stori.es, you see your username, your organization name, and the Sign out link. You click your username to access your user account detail page.  
+In the upper right corner of every page in stori.es, you see your username, your organization name, and the _Sign out_ link. You click your username to access your user account detail page.  
 
 On your user account page:
 * You can change your username, name, and password. 
