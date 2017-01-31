@@ -1,7 +1,7 @@
 In the upper right corner of every page in stori.es, you see your username, your organization name, and the _Sign out_ link. You click your username to access your user account detail page.  
 
 On your user account page:
-* You can change your username, name, and password. 
+* You can change your username, name, and [password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password). 
 * You can update your contact information and your language preferences. 
 * You can also see any stories you have submitted.  
 
@@ -25,7 +25,7 @@ Below your username, the page displays the information that corresponds to the v
 
 ### Preferences view
 From Preferences, you can:
-* Change your password
+* [Change your password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password)
 * Update your localization (language) settings
 
 By default, the _Password_ toggle button is selected. This view allows you to change your password. Click the _Localization_ toggle button to update your language settings.
