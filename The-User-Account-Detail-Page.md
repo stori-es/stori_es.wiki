@@ -108,6 +108,7 @@ _About Notes_. Notes are viewable by anyone in your organization with access to 
 ***  
 
 ## Notification tray  
+System warnings and messages from the stori.es platform appear in the [notification tray](https://github.com/stori-es/stori_es/wiki/1.1-Getting-Started#system-messages-and-warnings-display-in-the-notification-tray).
 
 
 
