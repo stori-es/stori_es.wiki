@@ -60,7 +60,10 @@ The name you chose to use within the stori.es platform as your display name. It 
 View and update your contact information, language preferences, and any notes associated with your user account.  
 * [Email] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#email) 
 * [Phone Numbers] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#phone-numbers)  
-* [Addresses] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#addresses)
+* [Addresses] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#addresses)  
+* [Social] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#social)  
+* [Languages] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#languages)  
+* [Notes] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#notes)
 
 ### Email  
 
@@ -81,7 +84,7 @@ View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The
 View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) physical address information associated with your account.  
 
 ### Social
-View, add, edit or delete social media contact information associated with your account. Include any of the following social media IDs:
+View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) social media contact information associated with your account. Include any of the following social media IDs:
 * Facebook
 * Twitter
 * LinkedIn
