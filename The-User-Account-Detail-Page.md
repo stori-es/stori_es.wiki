@@ -6,10 +6,11 @@ On your user account page:
 * You can also see any stories you have submitted.  
 
 Elements of the User Account Detail Page
-* Username
-* Preferences/Stories view
-* Display Name
-* Notification tray  
+* [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
+* [Preferences/Stories view icon] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
+* [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
+* [Display Name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
+* [Notification tray] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#notification-tray) 
 
 ## Username  
 Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or type enter.  
