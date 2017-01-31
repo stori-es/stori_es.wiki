@@ -36,7 +36,8 @@ Localization (language) settings let you:
 
 Use the following check boxes to indicate your language preferences:
 
-_Which languages are you proficient in? Mark your preferred language with a gold star._ Here, check the box next to each of the languages you are proficient in. **Note:** The ability to mark your preferred language with a gold star is not available yet. This field simply informs the stories platform administrators about your comfort level with each language. It does not have an affect on the language of the content you can view in stories.  
+_Which languages are you proficient in? Mark your preferred language with a gold star._ Here, check the box next to each of the languages you are proficient in. This field simply informs the stories platform administrators about your comfort level with each language. It does not have an affect on the language of the content you can view in stories.  
+**Note:** The ability to mark your preferred language with a gold star is not available yet. 
 
 
 _Only show me content in these languages by default._ 
