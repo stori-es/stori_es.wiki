@@ -105,7 +105,10 @@ In the Notes area, you can view any notes associated with the user or add a new 
 
 ***  
 _About Notes_. Notes are viewable by anyone in your organization with access to stori.es but are not visible to storytellers. Currently, once a note is added, it can be edited but not deleted.  
-***
+***  
+
+## Notification tray  
+
 
 
 
