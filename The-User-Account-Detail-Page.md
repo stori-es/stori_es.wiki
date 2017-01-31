@@ -9,8 +9,8 @@ Elements of the User Account Detail Page
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
 * [Preferences/Stories view icon] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
 * [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
-* [Display Name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
-* [User Profile] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile)
+* [Display name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
+* [User profile] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile)
 * [Notification tray] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#notification-tray) 
 
 ## Username  
@@ -53,7 +53,7 @@ Click the Preferences icon to return to the Preferences view.
 
 
 
-## Display Name  
+## Display name  
 The name you chose to use within the stori.es platform as your display name. It is associated with any stories, notes and attachments you submit in the platform.
 
 ## User profile  
