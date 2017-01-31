@@ -103,7 +103,9 @@ Displays the organization's view of the user's language preferences.
 ### Notes
 In the Notes area, you can view any notes associated with the user or add a new note. Just type the note you want to add into the editable text box and press the Post button.  
 
-_About Notes_. Notes are viewable by anyone in your organization with access to stori.es but are not visible to storytellers. Currently, once a note is added, it can be edited but not deleted.
+***  
+_About Notes_. Notes are viewable by anyone in your organization with access to stori.es but are not visible to storytellers. Currently, once a note is added, it can be edited but not deleted.  
+***
 
 
 
