@@ -10,6 +10,7 @@ Elements of the User Account Detail Page
 * [Preferences/Stories view icon] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
 * [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
 * [Display Name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
+* [User Profile] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile)
 * [Notification tray] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#notification-tray) 
 
 ## Username  
