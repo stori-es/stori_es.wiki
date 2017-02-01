@@ -5,7 +5,7 @@ On your user account page:
 * You can update your contact information and your language preferences. 
 * You can also see any stories you have submitted.  
 
-Elements of the User Account Detail Page
+**Elements of the User Account Detail Page**
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
 * [Preferences/Stories view icon] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
 * [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
