@@ -2,8 +2,8 @@ In the upper right corner of every page in stori.es, you see your username, your
 
 On your user account page:
 * You can change your [username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username), [name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name), and [password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password). 
-* You can update your contact information and your language preferences. 
-* You can also see any [stories] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#stories-view)you have submitted.  
+* You can update your [contact information] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile) and your language preferences. 
+* You can also see any [stories] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#stories-view) you have submitted.  
 
 **Elements of the User Account Detail Page**
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
