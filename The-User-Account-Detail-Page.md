@@ -1,9 +1,9 @@
 In the upper right corner of every page in stori.es, you see your username, your organization name, and the _Sign out_ link. You click your username to access your user account detail page.  
 
 On your user account page:
-* You can change your username, name, and [password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password). 
+* You can change your [username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username), [name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name), and [password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password). 
 * You can update your contact information and your language preferences. 
-* You can also see any stories you have submitted.  
+* You can also see any [stories] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#stories-view)you have submitted.  
 
 **Elements of the User Account Detail Page**
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
