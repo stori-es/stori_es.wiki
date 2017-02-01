@@ -1,4 +1,4 @@
-[Setting Your Primary Email Address]
+[Setting Your Primary Email Address] (https://github.com/stori-es/stori_es/wiki/Setting-Your-Primary-Email-Address)
 
 [If You Forget Your Password](https://github.com/stori-es/stori_es/wiki/If-You-Forget-Your-Password)
 
