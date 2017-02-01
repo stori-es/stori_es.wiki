@@ -6,4 +6,4 @@
 
 [If You Need Help from the stori.es Support Team](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team)  
 
-[The User Account Detail page]
+[The User Account Detail page] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page)
