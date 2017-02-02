@@ -15,7 +15,7 @@ To request a new password:
 
   ![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/178.pwusername.png) 
 
-4. A screen displays. It instructs you to check your email. Note that the Reset Password email is always sent to your primary email account. 
+4. A screen displays. It instructs you to check your email. Note that the Reset Password email is always sent to your [primary email address](https://github.com/stori-es/stori_es/wiki/Setting-Your-Primary-Email-Address). 
 
   ![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/177.pwcheckemail.png)  
 
