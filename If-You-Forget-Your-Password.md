@@ -10,7 +10,8 @@ To request a new password:
 
 ![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/172.forgotpw.png)  
 
-3. The Forgot password? screen displays. Type in your username or email address. Then click _Reset password_. 
+3. The Forgot password? screen displays. Type in your username or email address. Then click _Reset password_.  
+
   ![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/178.pwusername.png) 
 
 4. A screen displays. It instructs you to check your email. Note that the Reset Password email is always sent to your primary email account. When you receive the email in your primary email account, click the link in the email's first paragraph.  
