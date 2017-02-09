@@ -11,7 +11,7 @@ On your user account page:
 * [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
 * [Display name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
 * [User profile] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile)
-* [Notification tray] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#notification-tray) 
+ 
 
 ## Username  
 Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or press the enter key.  
@@ -107,8 +107,6 @@ In the Notes area, you can view any notes associated with the user or add a new 
 _About Notes_. Notes are viewable by anyone in your organization with access to stori.es but are not visible to storytellers. Currently, once a note is added, it can be edited but not deleted.  
 ***  
 
-## Notification tray  
-System warnings and messages from the stori.es platform appear in the [notification tray](https://github.com/stori-es/stori_es/wiki/1.1-Getting-Started#system-messages-and-warnings-display-in-the-notification-tray).
 
 
 
