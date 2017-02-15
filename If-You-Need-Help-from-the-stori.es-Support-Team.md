@@ -9,8 +9,17 @@ You can reach out for help from the stori.es support team whether or not you are
 To request support without signing in to stori.es:
 
 1. From your browser, go to the stori.es sign in page. 
-2. On the sign in page, click _Need Help?_ at the bottom of the screen. When you click _Need Help?_, two links are displayed at the bottom of the sign in screen: _[Forgot password](https://github.com/stori-es/stori_es/wiki/If-You-Forget-Your-Password)_ and _Contact support_. 
-3. Click _Contact support_. A [blank email message](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#about-the-support-email) opens in your device's default email application.
+2. On the sign in page, click _Need Help?_ at the bottom of the screen.  
+
+  ![The Need Help link.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/167.needhelp.png)  
+
+
+3. When you click _Need Help?_, two links are displayed at the bottom of the sign in screen: _[Forgot password](https://github.com/stori-es/stori_es/wiki/If-You-Forget-Your-Password)_ and _Contact support_.   
+Click _Contact support_.  
+
+  ![The Contact support link.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/contact_support.png)
+
+A [blank email message](https://github.com/stori-es/stori_es/wiki/If-You-Need-Help-from-the-stori.es-Support-Team#about-the-support-email) opens in your device's default email application.
 
 
 ## Getting Support If You Are Signed in to stori.es
