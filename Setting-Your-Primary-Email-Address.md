@@ -30,6 +30,7 @@ The steps below explain how to set your primary address:
 3. In the notification tray, you receive a message to check the email account you just entered. The stori.es platform sends an email so you can confirm your primary address.
 
 4. Check the email account you have chosen as you primary address. Follow the instructions in the email you receive from stori.es—click the link in the email to confirm your primary address.
+  ![The Confirm email address email.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/Confirm_your_email_address.png)  
 
 5. The Success screen displays. You have successfully set your primary address. You can now click _Sign in_ to sign in to stori.es using your primary email address. 
   ![The Success screen.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/Sign_in.png)
