@@ -46,15 +46,19 @@ Localization (language) settings let you:
 * indicate to the stories platform which languages you are proficient in
 * let you choose whether to see all stories in the platform, regardless of language, or to choose to see only those stories in the language(s) you select.
 
-Use the following check boxes to indicate your language preferences:
+Use the following check boxes to indicate your language preferences:  
 
-_Which languages are you proficient in? Mark your preferred language with a gold star._ Here, check the box next to each of the languages you are proficient in. This field simply informs the stories platform administrators about your comfort level with each language. It does not have an affect on the language of the content you can view in stories.  
-**Note:** The ability to mark your preferred language with a gold star is not available yet. 
+![Localization settings.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/localization_settings.png)
+
+1.  _Which languages are you proficient in? Mark your preferred language with a gold star._ Here, check the box next to each of the languages you are proficient in. This field simply informs the stories platform administrators about your comfort level with each language. It does not have an affect on the language of the content you can view in stories.  
+  **Note:** The ability to mark your preferred language with a gold star is not available yet. 
 
 
-_Only show me content in these languages by default._ 
-This box is unchecked by default. When this box is unchecked, you always see all stories in any language that match your search criteria. 
-If the box is checked, when you search for stories, your search returns only those stories written in the languages you have indicated you are proficient in. 
+2.  _Only show me content in these languages by default._ 
+  This box is unchecked by default. When this box is unchecked, you always see all stories in any language that match your search criteria. 
+  If the box is checked, when you search for stories, your search returns only those stories written in the languages you have indicated you are proficient in. 
+
+3.  Click the **Update** button to save your localization settings. 
 
 ### Stories view  
 
@@ -64,6 +68,8 @@ Click the Preferences icon to return to the Preferences view.
 
 
 ## Display name  
+  ![Display name.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/displayname.png)  
+
 The name you chose to use within the stori.es platform as your display name. It is associated with any stories, notes and attachments you submit in the platform.
 
 ## User profile  
