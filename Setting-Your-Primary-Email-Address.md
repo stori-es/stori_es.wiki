@@ -11,7 +11,8 @@ Once you let stori.es know your primary email address, you can log in to stori.e
 The steps below explain how to set your primary address:  
 
 1. If you have not yet set your primary email address, you receive a message in your [notification tray] (https://github.com/stori-es/stori_es/wiki/1.1-Getting-Started#system-messages-and-warnings-display-in-the-notification-tray) requesting that you choose one.  
-  Click the _Add an email address_ link in the notification.
+  Click the _Add an email address_ link in the notification.  
+  ![The Choose primary email address notification.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/primaryemail.png)
 
   **Note:** If you have more than one email address associated with your stori.es account, you may receive a notification message that displays a list of your email addresses. You can either:  
 
@@ -19,7 +20,9 @@ The steps below explain how to set your primary address:
 
   **b.** or click the _Add an email address_ link to use as your primary address an email address not yet associated with your stori.es account. If you choose this option, continue to step 2.
 
-2. Type in your primary email address in the editable text box that appears. Remember, your primary email address is the one you will now be able to use to sign in to stori.es, as an alternative to signing in with your username. Click _Confirm primary email address_.
+2. Type in your primary email address in the editable text box that appears. Remember, your primary email address is the one you will now be able to use to sign in to stori.es, as an alternative to signing in with your username. Click _Confirm primary email address_.  
+
+  ![The Add an email address editable text box.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/addemailnote.png)
 
 3. In the notification tray, you receive a message to check the email account you just entered. The stori.es platform sends an email so you can confirm your primary address.
 
