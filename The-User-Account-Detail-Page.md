@@ -7,8 +7,7 @@ On your user account page:
 * You can update your [contact information] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile) and your [language preferences] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#updating-your-localization-language-settings). 
 * You can also see any [stories] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#stories-view) you have submitted.  
 
-
-![The user account page.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/useraccount.png)
+<img src="https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/useraccount.png" width="700">
 
 **Elements of the User Account Detail Page**
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
