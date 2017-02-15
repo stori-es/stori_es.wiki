@@ -12,21 +12,24 @@ On your user account page:
 
 **Elements of the User Account Detail Page**
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
-* [Preferences/Stories view icon] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
+* [Preferences/Stories view icons] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
 * [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
 * [Display name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
 * [User profile] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile)
  
 
 ## Username  
-  ![Username.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/username.png)
+
+  ![Username.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/username.png)  
+
 Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or press the enter key.  
 
 
-## Preferences/Stories view icon  
-  ![Stories view icon.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/stori_es_icon.png)
-This icon lets you choose to display either your preferences or any stories you have submitted. The Preferences view is displayed by default. Click on the Stories icon to see the Stories view. 
-  From the Stories view, click on the Preferences icon ![Preferences icon.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/preferences icon.png)to return to the Preferences view.
+## Preferences/Stories view icons  
+  ![Stories view icon.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/stori_es_icon.png)  
+   ![Preferences icon.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/preferences icon.png)
+
+These icons lets you choose to display either your preferences or any stories you have submitted. The Preferences view is displayed by default. Click on the Stories icon to see the Stories view. From the Stories view, click on the Preferences icon to return to the Preferences view.
 
 ## Preferences/Stories view  
 Below your username, the page displays the information that corresponds to the view you choose: Preferences or Stories.  
