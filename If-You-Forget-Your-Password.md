@@ -29,7 +29,9 @@ To request a new password:
 
   ![The Reset password window.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/170.resetpw.png)
  
-7. The Success window displays. You have successfully reset your password. You can now click _Sign in_ to log in to stori.es. The sign in screen appears, where you can enter your user name and new password.
+7. The Success window displays. You have successfully reset your password. You can now click _Sign in_ to log in to stori.es. The sign in screen appears, where you can enter your user name and new password.  
+
+  ![The Success window.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/success.png)
 
 
 
