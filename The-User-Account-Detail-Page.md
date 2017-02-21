@@ -11,7 +11,7 @@ On your user account page:
 
 **Elements of the User Account Detail Page**
 * [Username] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#username)
-* [Preferences/Stories view icons] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icon)
+* [Preferences/Stories view icons] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view-icons)
 * [Preferences/Stories view] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferencesstories-view)
 * [Display name] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#display-name)
 * [User profile] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#user-profile)
