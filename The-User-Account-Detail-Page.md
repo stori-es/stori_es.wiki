@@ -85,7 +85,7 @@ View and update your contact information, language preferences, and any notes as
 
 ### Email  
 
-View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) addresses associated with your account.  
+View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-information) addresses associated with your account.  
 
 Note that if the email field contains an invalid email address, a warning icon displays. An invalid email address is any address to which stori.es is unable to successfully send an email. It means we tried to send an email to the address and received a "failed to deliver" message.  
 
@@ -93,16 +93,16 @@ A yellow icon <img src="https://raw.githubusercontent.com/wiki/stori-es/stori_es
 
 A red icon <img src="https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/93.redwarningicon.png"> indicates the email address is permanently unable to receive messages (if, for example, the email contains a typo or the address is for an old account that no longer exists).
 
-You can [edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) the invalid address.  
+You can [edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-information) the invalid address.  
 
 ### Phone Numbers
-View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) phone numbers associated with your account.  
+View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-information) phone numbers associated with your account.  
 
 ### Addresses
-View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) physical address information associated with your account.  
+View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-information) physical address information associated with your account.  
 
 ### Social
-View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-informationemail) social media contact information associated with your account. Include any of the following social media IDs:
+View, [add, edit or delete] (https://github.com/stori-es/stori_es/wiki/1.2.5-The-Storyteller-Detail#adding-editing-and-deleting-contact-information) social media contact information associated with your account. Include any of the following social media IDs:
 * Facebook
 * Twitter
 * LinkedIn
