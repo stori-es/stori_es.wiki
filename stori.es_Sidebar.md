@@ -6,7 +6,8 @@
 ### [Publishing Collections] (https://github.com/stori-es/stori_es/wiki/1.4-Publishing-Collections#publishing-collections)
 ### [Embedding stori.es Content on a Website] (https://github.com/stori-es/stori_es/wiki/1.5-Embedding-stori.es-Content-on-a-Website#embedding-stories-content-on-a-website)
 ### [Working with Search] (https://github.com/stori-es/stori_es/wiki/1.6-Working-with-Search)
-### [Useful Tools] (https://github.com/stori-es/stori_es/wiki/1.7-Useful-Tools)
+### [Useful Tools] (https://github.com/stori-es/stori_es/wiki/1.7-Useful-Tools)  
+### [Managing Your stori.es Account] (https://github.com/stori-es/stori_es/wiki/1.8-Managing-Your-stori.es-Account)
 
 # [stori.es Developer Reference](https://github.com/stori-es/stori_es/wiki/2.1-stori.es-Developer-Reference)
 # [stori.es QA Testing Reference] (https://github.com/stori-es/stori_es/wiki/3.1-stori.es-QA-Testing-Reference)
