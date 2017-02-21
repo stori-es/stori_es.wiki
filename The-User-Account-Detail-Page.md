@@ -21,7 +21,7 @@ On your user account page:
 
   ![Username.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/username.png)  
 
-Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field or press the enter key.  
+Displays your username. To edit this field, position your cursor anywhere on your username and click. The field becomes editable. Enter any changes you would like to make. To save your changes, just click anywhere outside the editable text field.  
 
 
 ## Preferences/Stories view icons  
