@@ -36,9 +36,11 @@ Below your username, the page displays the information that corresponds to the v
 ### Preferences view
 
 
-![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/password.png) By default, the _Password_ toggle button is selected. This view allows you to [change your password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password).  
+![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/password.png)  
+By default, the _Password_ toggle button is selected. This view allows you to [change your password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password).  
 
-![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/local.png) Click the _Localization_ toggle button to [update your localization (language) settings] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#updating-your-localization-language-settings).
+![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/local.png)  
+Click the _Localization_ toggle button to [update your localization (language) settings] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#updating-your-localization-language-settings).
 
 #### Updating Your Localization (language) Settings
 
