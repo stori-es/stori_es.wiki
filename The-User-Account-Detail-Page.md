@@ -31,7 +31,7 @@ Displays your username. To edit this field, position your cursor anywhere on you
 These icons lets you choose to display either your preferences or any stories you have submitted. The Preferences view is displayed by default. Click on the Stories icon to see the Stories view. From the Stories view, click on the Preferences icon to return to the Preferences view.
 
 ## Preferences/Stories view  
-Below your username, the page displays the information that corresponds to the view you choose: [Preferences](https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferences-view) or Stories.  
+Below your username, the page displays the information that corresponds to the view you choose: [Preferences](https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#preferences-view) or [Stories](https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#stories-view).  
 
 ### Preferences view
 From Preferences, you can:
