@@ -72,7 +72,7 @@ Click the Preferences icon to return to the Preferences view.
 ## Display name  
   ![Display name.](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/displayname.png)  
 
-The name you chose to use within the stori.es platform as your display name. It is associated with any stories, notes and attachments you submit in the platform.
+The name you choose to use within the stori.es platform as your display name. It is shown along with any stories, notes and attachments you submit in the platform.
 
 ## User profile  
 View and update your contact information, language preferences, and any notes associated with your user account.  
