@@ -36,7 +36,7 @@ Below your username, the page displays the information that corresponds to the v
 ### Preferences view
 From Preferences, you can:
 * [Change your password] (https://github.com/stori-es/stori_es/wiki/Changing-Your-Password)
-* Update your localization (language) settings
+* [Update your localization (language) settings] (https://github.com/stori-es/stori_es/wiki/The-User-Account-Detail-Page#updating-your-localization-language-settings)
 
 ![](https://raw.githubusercontent.com/wiki/stori-es/stori_es/images/password.png) By default, the _Password_ toggle button is selected. This view allows you to change your password.  
 
