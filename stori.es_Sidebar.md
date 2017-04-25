@@ -10,4 +10,11 @@
 ### [Managing Your stori.es Account](https://github.com/stori-es/stori_es/wiki/1.8-Managing-Your-stori.es-Account)
 
 # [stori.es Developer Reference](https://github.com/stori-es/stori_es/wiki/2.1-stori.es-Developer-Reference)
-# [stori.es QA Testing Reference](https://github.com/stori-es/stori_es/wiki/3.0-stori.es-QA-Testing-Reference)
+# [stori.es QA Testing Reference](https://github.com/stori-es/stori_es/wiki/3.0-stori.es-QA-Testing-Reference)  
+### [Using the QA Testing Guide](https://github.com/stori-es/stori_es/wiki/3.1-Using-the-QA-Testing-Guide)  
+### [Testing Procedure: an Overview](https://github.com/stori-es/stori_es/wiki/3.2-Testing-Procedure:-an-Overview)  
+### [QA Workflow](https://github.com/stori-es/stori_es/wiki/3.3-QA-Workflow)  
+### [Smoke Testing](https://github.com/stori-es/stori_es/wiki/3.4-Smoke-Testing)  
+### [Feature Specific Testing](https://github.com/stori-es/stori_es/wiki/3.5-Feature-Specific-Testing)  
+### [Whole Platform Review](https://github.com/stori-es/stori_es/wiki/3.6-Whole-Platform-Review)  
+### [API Testing](https://github.com/stori-es/stori_es/wiki/3.7-API-Testing)
