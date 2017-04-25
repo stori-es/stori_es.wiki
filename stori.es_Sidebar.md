@@ -10,4 +10,4 @@
 ### [Managing Your stori.es Account](https://github.com/stori-es/stori_es/wiki/1.8-Managing-Your-stori.es-Account)
 
 # [stori.es Developer Reference](https://github.com/stori-es/stori_es/wiki/2.1-stori.es-Developer-Reference)
-# [stori.es QA Testing Reference](https://github.com/stori-es/stori_es/wiki/3.1-stori.es-QA-Testing-Reference)
+# [stori.es QA Testing Reference](https://github.com/stori-es/stori_es/wiki/3.0-stori.es-QA-Testing-Reference)
